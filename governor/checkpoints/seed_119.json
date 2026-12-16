@@ -1,0 +1,12 @@
+{
+  "checkpoint_name": "seed_119",
+  "payload": {
+    "grid_g6_rate": 0.7045454545454546,
+    "logic_g6_rate": 0.06818181818181818,
+    "n_summaries": 28,
+    "seed": 119,
+    "str_g5_rate": 0.6296296296296297
+  },
+  "payload_sha256": "63a13a2f7a4839c8a6978dd587f042b37ea2d4708d4ab0877fcbe663276ac66f",
+  "timestamp_utc": "2026-12-16T01:27:44Z"
+}

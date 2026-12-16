@@ -141,9 +141,10 @@ def main() -> None:
         "all_caught": caught_n == len(results),
         "vectors": results,
     }
-    (ROOT / "verifier" / "V13_TAMPER_RESULTS.json").write_text(
-        json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8"
-    )
+    if "--write" in sys.argv:
+        (ROOT / "verifier" / "V13_TAMPER_RESULTS.json").write_text(
+            json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+        )
     print(f"V13 TAMPER SUITE: {caught_n}/{len(results)} CAUGHT")
     for r in results:
         print(f"  [{'PASS' if r['caught'] else 'FAIL'}] {r['id']} -> {r['fail_signals']}")

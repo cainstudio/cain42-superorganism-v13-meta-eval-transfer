@@ -1,6 +1,6 @@
 # CAIN-42 Superorganism V13: Autonomous Algebraic Discovery, Improved Search Machinery, and Zero-Shot Cross-Domain Transfer (G0→G6)
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open**
 
 Internal confirmatory study, 16 December 2026. The protocol, engine, domains, statistics module, and runner were hashed into [`FROZEN.sha256`](FROZEN.sha256) at `2026-12-16T01:21:25Z` **before** running any of the 20 fresh confirmatory seeds (`101..120`) or touching either unfamiliar transfer domain (`Grid2DDSL`, `LogicCircDSL`).
 
@@ -102,3 +102,6 @@ python3 -I -B verifier/tamper_test.py
 * [`governor/receipts.jsonl`](governor/receipts.jsonl) — SHA-256 hash-chained MCPGate authorization receipts
 * [`adversarial/V13_ADVERSARIAL_RESULTS.json`](adversarial/V13_ADVERSARIAL_RESULTS.json) — 26/26 adversarial governance tests
 * [`verifier/V13_TAMPER_RESULTS.json`](verifier/V13_TAMPER_RESULTS.json) — 8/8 tamper injection results
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
